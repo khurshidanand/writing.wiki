@@ -3,10 +3,10 @@ Developer Portal allows you to update, add, and delete IP addresses in bulk acco
 
 ## Advantages of Using Public API Calls
 Following are the advantages of API calls:
-* Flexible IP Address List Customization: Users have higher flexibility to customize the IP address lists according to their requirements. For example, small organizations can deploy lean IP address lists, while large organizations can deploy huge IP address lists.
-* Security Compliance: Ensures that only correctly formatted IP addresses are in the IP address lists and there are no duplicate IP addresses. For example, all IP addresses must be between /13 and /32 subnet masks. IP addresses above /24 are automatically changed to /24 subnets.
-* Enhanced Efficiency: All types of users can perform bulk actions using the API calls. Users can add, update, and delete IP addresses based on the traffic in their networks.
-* Third-party Support: Facilitates third-party SIEM (Security Information and Event Management) integrations and streamlines the management of IP address lists.
+* **Flexible IP Address List Customization**: Users have higher flexibility to customize the IP address lists according to their requirements. For example, small organizations can deploy lean IP address lists, while large organizations can deploy huge IP address lists.
+* **Security Compliance**: Ensures that only correctly formatted IP addresses are in the IP address lists and there are no duplicate IP addresses. For example, all IP addresses must be between /13 and /32 subnet masks. IP addresses above /24 are automatically changed to /24 subnets.
+* **Enhanced Efficiency**: All types of users can perform bulk actions using the API calls. Users can add, update, and delete IP addresses based on the traffic in their networks.
+* **Third-party Support**: Facilitates third-party SIEM (Security Information and Event Management) integrations and streamlines the management of IP address lists.
 
 ## Accessing Developer Portal
 To access Developer Portal, perform these steps:
