@@ -3,12 +3,12 @@ To add a new service account:
 1. Click User Management. 
 1. On the User Management screen, click the Service Account tab. The following information appears.
 
-`| Headings     | Description |
+| Headings     | Description |
 |--------------|-------------|
 | Name         | Displays the full name of a service account user. |
 | Description  | Displays the description of the service account. |
 | Client ID    | Displays the Client ID of the service account user. |
-| Action       | Allows you to delete a service account. |`
+| Action       | Allows you to delete a service account. |
 
 To view further details of a service account, click anywhere on the service account information.
 1. Click the Service Account button.
