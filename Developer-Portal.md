@@ -14,7 +14,7 @@ To access Developer Portal, perform these steps:
 1. Click Developer Portal. 
 The API Suite page is displayed. Here all the API calls are available, using which you can add, update, or delete the IP addresses. 
 However, before you send API calls, it is mandatory to generate an Auth Token first, for which you must have Client Key and Client Secret with you. 
-To know how to generate Client Key and Client Secret, see [Adding Service Accounts](
+To know how to generate Client Key and Client Secret, see Adding Service Accounts.
 1. Expand the /api/external-api/token/tenant/{tenantName} API call under external-api-controller to generate an Auth Token. 
 1. Click the Try it out button.
 1. Enter the Tenant Name in the tenantName field.
